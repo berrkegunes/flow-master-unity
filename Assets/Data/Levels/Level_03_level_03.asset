@@ -1,0 +1,249 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20b46eeb8af675348bb54d31d0107390, type: 3}
+  m_Name: Level_03_level_03
+  m_EditorClassIdentifier: Assembly-CSharp::FlowMaster.Data.LevelDefinitionSO
+  LevelId: level_03
+  DisplayName: 03  TRI-CORE
+  Width: 6
+  Height: 6
+  MaxTicks: 64
+  Tiles:
+  - X: 0
+    Y: 0
+    Type: 2
+    Direction: 1
+    Color: 2
+    IsRotatable: 0
+  - X: 1
+    Y: 0
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 2
+    Y: 0
+    Type: 1
+    Direction: 0
+    Color: 0
+    IsRotatable: 1
+  - X: 3
+    Y: 0
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 4
+    Y: 0
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 5
+    Y: 0
+    Type: 0
+    Direction: 0
+    Color: 0
+    IsRotatable: 0
+  - X: 0
+    Y: 1
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 1
+    Y: 1
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 2
+    Y: 1
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 3
+    Y: 1
+    Type: 4
+    Direction: 0
+    Color: 0
+    IsRotatable: 0
+  - X: 4
+    Y: 1
+    Type: 1
+    Direction: 2
+    Color: 0
+    IsRotatable: 1
+  - X: 5
+    Y: 1
+    Type: 3
+    Direction: 1
+    Color: 2
+    IsRotatable: 0
+  - X: 0
+    Y: 2
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 1
+    Y: 2
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 2
+    Y: 2
+    Type: 4
+    Direction: 0
+    Color: 0
+    IsRotatable: 0
+  - X: 3
+    Y: 2
+    Type: 1
+    Direction: 3
+    Color: 0
+    IsRotatable: 1
+  - X: 4
+    Y: 2
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 5
+    Y: 2
+    Type: 3
+    Direction: 1
+    Color: 4
+    IsRotatable: 0
+  - X: 0
+    Y: 3
+    Type: 2
+    Direction: 1
+    Color: 4
+    IsRotatable: 0
+  - X: 1
+    Y: 3
+    Type: 1
+    Direction: 2
+    Color: 0
+    IsRotatable: 1
+  - X: 2
+    Y: 3
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 3
+    Y: 3
+    Type: 1
+    Direction: 0
+    Color: 0
+    IsRotatable: 1
+  - X: 4
+    Y: 3
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 5
+    Y: 3
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 0
+    Y: 4
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 1
+    Y: 4
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 2
+    Y: 4
+    Type: 1
+    Direction: 2
+    Color: 0
+    IsRotatable: 1
+  - X: 3
+    Y: 4
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 4
+    Y: 4
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 5
+    Y: 4
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 0
+    Y: 5
+    Type: 2
+    Direction: 1
+    Color: 1
+    IsRotatable: 0
+  - X: 1
+    Y: 5
+    Type: 1
+    Direction: 1
+    Color: 0
+    IsRotatable: 1
+  - X: 2
+    Y: 5
+    Type: 1
+    Direction: 0
+    Color: 0
+    IsRotatable: 1
+  - X: 3
+    Y: 5
+    Type: 4
+    Direction: 0
+    Color: 0
+    IsRotatable: 0
+  - X: 4
+    Y: 5
+    Type: 1
+    Direction: 2
+    Color: 0
+    IsRotatable: 1
+  - X: 5
+    Y: 5
+    Type: 3
+    Direction: 1
+    Color: 1
+    IsRotatable: 0
+  Spheres:
+  - Id: 1
+    Color: 1
+    StartX: 0
+    StartY: 5
+  - Id: 2
+    Color: 4
+    StartX: 0
+    StartY: 3
+  - Id: 3
+    Color: 2
+    StartX: 0
+    StartY: 0
